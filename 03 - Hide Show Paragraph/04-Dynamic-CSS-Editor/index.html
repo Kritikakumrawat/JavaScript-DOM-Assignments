@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic CSS Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="editor">
+        <h1>Typography Playground</h1>
+        <p class="subtitle">Customize your text and see the changes instantly.</p>
+
+        <section class="preview">
+            <span>LIVE PREVIEW</span>
+            <div class="text-here" id="text-container">
+                This is some example text
+            </div>
+        </section>
+
+        <section class="controls">
+            <div class="control-group">
+                <label for="colorbox">Text Color</label>
+                <div class="input-row">
+                    <input type="text" id="colorbox" placeholder="e.g. purple">
+                    <button id="colorchange">Apply Color</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label for="fontsize">
+                    Font Size: <span id="sizeValue">55</span>px
+                </label>
+                <input type="range" id="fontsize" min="10" max="100" value="55">
+            </div>
+
+            <div class="control-group">
+                <label>Text Style</label>
+                <div class="style-buttons">
+                    <button id="bold" class="stylebt">Bold</button>
+                    <button id="italic" class="stylebt">Italic</button>
+                    <button id="underline" class="stylebt">Underline</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label for="list">Font Family</label>
+                <select id="list">
+                    <option value="serif">Serif</option>
+                    <option value="sans-serif" selected>Sans-Serif</option>
+                    <option value="monospace">Monospace</option>
+                    <option value="cursive">Cursive</option>
+                    <option value="fantasy">Fantasy</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <button id="getstyle" class="copy-btn">Get CSS Properties</button>
+            </div>
+
+            <div class="css-output">
+                <h3>Generated CSS</h3>
+                <p id="css-props">Your CSS properties will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

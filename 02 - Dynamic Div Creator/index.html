@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Div Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Dynamic Div Creator</h1>
+        <p>Create your own custom boxes!</p>
+
+        <div class="form">
+            <input type="number" id="width" placeholder="Width (px)" min="50">
+            <input type="number" id="height" placeholder="Height (px)" min="50">
+            <input type="text" id="boxText" placeholder="Enter box text">
+
+            <button onclick="handleCreate()">Create Box</button>
+            <button onclick="clearBoxes()" class="clear-btn">Clear All</button>
+        </div>
+
+        <div id="container"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
